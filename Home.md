@@ -8,5 +8,5 @@ La ignición es gatillada en el método `SpaceNav.create()`. En este punto confi
 
 ## Pantalla principal `PantallaMenu`
 
-En pantalla menu, guardamos una referencia al juego `SpaceNav`, así como una referencia al `batch` del juego.
+En pantalla menu, guardamos una referencia al juego `SpaceNav`, así como una referencia al `SpriteBatch` y al `ShapeRenderer` del juego. Ambos utilizados para dibujar elementos en pantalla
 
